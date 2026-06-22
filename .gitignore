@@ -1,0 +1,36 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Editors / IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env / secrets (defensive — none exist today, but lock it down)
+.env
+.env.*
+!.env.example
+
+# Node (defensive — project is zero-build, but block node_modules if someone later runs npm)
+node_modules/
+dist/
+build/
+.cache/
+
+# OS scratch
+._*
